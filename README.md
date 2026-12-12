@@ -5,7 +5,6 @@
 I'm an M.S. Information Systems student at Dakota State University and have a B.S. in Computer Science from the University of Kansas. I work where security controls meet compliance: testing controls, reviewing evidence, and building tools that make audit and security work faster and easier to trace.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devarth--patel-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devarth-patel)
-[![Website](https://img.shields.io/badge/Website-dpatel.me-111111?logo=googlechrome&logoColor=white)](https://dpatel.me)
 [![Email](https://img.shields.io/badge/Email-Dev.Patel%40trojans.dsu.edu-D14836?logo=gmail&logoColor=white)](mailto:Dev.Patel@trojans.dsu.edu)
 
 ---
