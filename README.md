@@ -42,6 +42,7 @@ A locally hosted retrieval-augmented assistant for IT auditors, designed to find
 | [BuddyAllocator](https://github.com/dpate20/BuddyAllocator) | Buddy memory allocation algorithm | C |
 
 All security testing is done in controlled lab environments or approved coursework.
+
 ---
 
 ## 📋 Frameworks & standards
