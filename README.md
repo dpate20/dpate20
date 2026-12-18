@@ -1,7 +1,5 @@
 # Hi, I'm Dev 👋
 
-# Hi, I'm Dev 👋
-
 **IT Audit · GRC · Detection & Security Monitoring**
 
 I'm an M.S. Information Systems student at Dakota State University and have a B.S. in Computer Science from the University of Kansas. I work where security controls meet compliance: testing controls, reviewing evidence, and building tools that make audit and security work faster and easier to trace. I also build security monitoring labs and Python tools that analyze network traffic to surface suspicious activity.
